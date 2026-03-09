@@ -1,0 +1,27 @@
+# Elixir/Erlang
+_build/
+deps/
+*.beam
+*.plt
+erl_crash.dump
+.elixir_ls/
+.erlang.cookie
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
